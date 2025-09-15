@@ -1,0 +1,35 @@
+
+cf_model: lightgcn
+
+n_ui_layers: [2]
+n_mm_layers: [2]
+
+embedding_size: 128
+feat_embed_dim: 128
+# baby
+ifa: [0.3]
+cma_l: [1e-3]
+cma_g: [1e-3]
+uig: 1
+iig: 0
+
+# #sports
+# ifa: [0.3]
+# cma_l: [1e-3]
+# cma_g: [1e-3]
+# uig: 1
+# iig: 0
+
+# #clothing
+# embedding_size: 256
+# feat_embed_dim: 256
+# ifa: [0.3]
+# cma_l: [1e-3]
+# cma_g: [0]
+# uig: 0.1
+# iig: 0.9
+
+dropout: 0.8
+
+
+hyper_parameters: ["n_ui_layers", "n_mm_layers", "ifa", "cma_l","cma_g"]
